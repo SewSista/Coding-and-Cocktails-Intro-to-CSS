@@ -1,11 +1,20 @@
 body {
   background-color: #F8F4EC;
 }
-h1 {
+nav {
+    color: #E83C91;
+}
+h1,
+h2,
+h3 {
     color: #43334C;
 }
-h2 {
-    color: #43334C;
-}.drinks {
+.drinks {
   background-color: #FF8FB7;
+}
+footer {
+    color:#E83C91
+}
+main li:hover {
+    background-color: #E83C91;
 }
